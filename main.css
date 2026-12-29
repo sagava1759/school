@@ -112,13 +112,6 @@ a {
     text-transform: uppercase;
 }
 
-.hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 24px;
-}
-
 .button {
     display: inline-block;
     padding: 10px 18px;
@@ -451,6 +444,14 @@ h2,
 
 .site-footer p {
     margin: 0;
+}
+
+.footer-top-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: white;
+    font-weight: 700;
+    text-decoration: underline;
 }
 
 @media (max-width: 620px) {
